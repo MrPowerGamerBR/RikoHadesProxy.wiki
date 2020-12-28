@@ -1,5 +1,7 @@
 Com um pequeno script é possível alterar a URL que o Home Broker se comunica, assim podendo alterar para a URL de um proxy ou algo do tipo.
 
+Neste script eu estou apenas alterando a URL do Hades, mas você pode alterar a URL de outros elementos da lista de `objServers`.
+
 ```js
 // ==UserScript==
 // @name        Replace Hades WSS with Proxy WSS
