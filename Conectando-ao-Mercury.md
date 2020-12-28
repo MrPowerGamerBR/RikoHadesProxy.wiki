@@ -1,0 +1,16 @@
+Diferente do Hades, o Mercury requer que você suporte deflate, ou seja, se a sua requisiação de conexão ao WebSocket server não possuir no header
+```
+Sec-WebSocket-Extensions: permessage-deflate
+```
+
+Você será bloqueado com o seguinte request:
+```html
+<HTML><HEAD>
+<TITLE>Service Unavailable</TITLE>
+</HEAD><BODY>
+<H1>Service Unavailable - Zero size object</H1>
+The server is temporarily unable to service your request.  Please try again
+later.<P>
+Reference&#32;&#35;15&#46;2f2488c8&#46;1609162322&#46;3417972c
+</BODY></HTML>
+```
