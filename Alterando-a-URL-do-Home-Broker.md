@@ -1,10 +1,10 @@
 Com um pequeno script é possível alterar a URL que o Home Broker se comunica, assim podendo alterar para a URL de um proxy ou algo do tipo.
 
-Neste script eu estou apenas alterando a URL do Hades, mas você pode alterar a URL de outros elementos da lista de `objServers`.
+Neste script eu estou apenas alterando a URL do Hades e do Mercury, mas você pode alterar a URL de outros elementos da lista de `objServers`.
 
 ```js
 // ==UserScript==
-// @name        Replace Hades WSS with Proxy WSS
+// @name        Replace rico.com.vc WSS with Proxy WSS
 // @namespace   Violentmonkey Scripts
 // @include     https://homebroker.rico.com.vc/
 // @grant       none
@@ -18,6 +18,10 @@ Neste script eu estou apenas alterando a URL do Hades, mas você pode alterar a 
 console.log(window.parent.objServers)
 
 console.log("Using Local WS proxy...")
+
+// Hades Proxy
 window.parent.objServers.prod.ARR_IP_PORT_EXECUTION = [ "ws://127.0.0.1:8777/ws" ]
+// Mercury/Market Data Proxy
+window.parent.objServers.prod.ARR_IP_PORT_MARKET_DATA = [ "ws://127.0.0.1:8778/ws" ]
 
 console.log(window.parent.objServers)
