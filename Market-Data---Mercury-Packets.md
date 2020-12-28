@@ -1,4 +1,6 @@
-Diretamente do `app.js`, enquanto ainda não fiz engenharia reversa de como o Mercury Proxy funciona, decidi deixar os dados aqui.
+# Protocolo diretamente do `app.js`
+
+Como o código do `app.js` não é ofuscado e nem minificado, é possível ver todos os pacotes que o Home Broker espera do servidor e quais pacotes do Home Broker envia para o servidor!
 
 ```js
 const MarketData = Object.freeze({
