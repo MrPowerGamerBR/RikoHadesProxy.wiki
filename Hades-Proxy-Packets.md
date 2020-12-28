@@ -1,8 +1,8 @@
-# Diretamente do `app.js`
+# Protocolo diretamente do `app.js`
 
 Como o código do `app.js` não é ofuscado e nem minificado, é possível ver todos os pacotes que o Home Broker espera do servidor e quais pacotes do Home Broker envia para o servidor!
 
-### Enviado pelo Browser
+## Enviado pelo Browser
 ```js
     this.objSender = {
       cOrder: ['03', _OrderModule_SenderModule_CancelOrderMsgSenderServiceControl_js__WEBPACK_IMPORTED_MODULE_12__.default.exec],
@@ -31,7 +31,7 @@ Como o código do `app.js` não é ofuscado e nem minificado, é possível ver t
     };
 ```
 
-### Enviado pelo Server
+## Enviado pelo Server
 ```js
     const accountInfoMsgServiceControl = new _v2_submodules_MessageModule_InfoProxy_receivers_AccountInfoMsgServiceControl_js__WEBPACK_IMPORTED_MODULE_0__.default(this);
     this.objReceiver = {
@@ -92,3 +92,10 @@ Como o código do `app.js` não é ofuscado e nem minificado, é possível ver t
     };
   }
 ```
+
+# Como os pacotes são formados?
+**Exemplo de um pacote:** `25|2701|1234567||1|MGLU3|B|0|0|0.0000|0.0000|2|1|24|0|24.9700|0.0000|0`
+
+Você pode apenas separar por `|` o payload, sendo o primeiro elemento da lista o Packet ID. (Neste caso, `25`)
+
+Packet IDs possuem padding, ou seja, `01` em vez de `1`
