@@ -1,4 +1,4 @@
-Diferente do Hades, o Mercury requer que você suporte deflate, ou seja, se a sua requisiação de conexão ao WebSocket server não possuir no header
+Diferente do Hades, o Mercury requer que o seu client de WebSocket suporte deflate, se a sua requisiação de conexão ao WebSocket server não possuir no header
 ```
 Sec-WebSocket-Extensions: permessage-deflate
 ```
