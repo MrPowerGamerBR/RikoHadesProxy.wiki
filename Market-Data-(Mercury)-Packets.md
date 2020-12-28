@@ -72,3 +72,7 @@ const MarketData = Object.freeze({
   SERVER_TIMEZONE: 91
 });
 ```
+
+# Packets
+
+Packets usam formato little endian
