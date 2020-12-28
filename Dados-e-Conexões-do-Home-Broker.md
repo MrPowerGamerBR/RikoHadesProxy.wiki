@@ -22,9 +22,10 @@
 
 **Market Data (Mercury Proxy):**
 * Parece ser utilizado para comunicação de valores de ações.
-* Pacotes parecem estar em formato binário.
+* Pacotes estão em formato binário.
 * **URL:** `wss://mercuryproxy.rico.com.vc:443/wss`
 
 **Hades Proxy:**
 * Realiza a comunicação de diversas ações no Home Broker, como posição atual de ações, compra e venda de ações, status de ordens, etc.
+* Valores de ações *não* são atualizados pelo Hades, e sim pelo Mercury, mesmo que o Hades tenha algumas fields relacionadas a valores de ações.
 * **URL:** `wss://hadesproxy.rico.com.vc:443/wss`
