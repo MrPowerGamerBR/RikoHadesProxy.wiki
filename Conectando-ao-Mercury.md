@@ -14,3 +14,5 @@ later.<P>
 Reference&#32;&#35;15&#46;2f2488c8&#46;1609162322&#46;3417972c
 </BODY></HTML>
 ```
+
+Lembrando que como os pacotes usam deflate, os pacotes serão comprimidos com deflate!
