@@ -1,5 +1,3 @@
-## Market Data Packets
-
 Diretamente do `app.js`, enquanto ainda não fiz engenharia reversa de como o Mercury Proxy funciona, decidi deixar os dados aqui.
 
 ```js
